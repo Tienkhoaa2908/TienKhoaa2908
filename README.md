@@ -28,7 +28,7 @@ sản phẩm hoàn chỉnh.
 **Open to internships and research collaborations** in ML, data science and quantitative
 finance. / Sẵn sàng cho các cơ hội thực tập và hợp tác nghiên cứu.
 
-## `> ls featured_projects/`
+## `> Featured_projects/`
 
 ### 🏆 [NoSleepClub Support Desk](https://github.com/Tienkhoaa2908/NSC-helpdesk---MLAI-hackathon-2026) · MLAI Hackathon 2026
 
