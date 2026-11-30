@@ -4,7 +4,7 @@
 
 **Data Science @ HCMUT · Year 2 · GPA 3.7/4.0 (first year)**
 
-Machine Learning · Quantitative Finance · Applied AI Systems
+Machine Learning · Deep Learning · LLM · Quantitative Finance · Applied AI Systems
 
 🏆 **1st Prize, VNG Track · 3rd Place Overall** — MLAI Hackathon 2026<br>
 📄 **First author, ISAS 2026** — Top 5 Vietnamese teams · paper under IOP review<br>
@@ -14,7 +14,7 @@ Machine Learning · Quantitative Finance · Applied AI Systems
 
 </div>
 
-## `> whoami`
+## `> About me`
 
 I'm a second-year Data Science student at Ho Chi Minh City University of Technology (HCMUT).
 I work on machine learning, quantitative finance and AI systems. I enjoy taking a messy
