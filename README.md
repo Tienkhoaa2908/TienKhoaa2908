@@ -25,7 +25,7 @@ Sinh viên năm 2 ngành Khoa học Dữ liệu, Trường Đại học Bách kh
 machine learning, tài chính định lượng và hệ thống AI, từ xử lý dữ liệu đến mô hình và
 sản phẩm hoàn chỉnh.
 
-**Open to internships and research collaborations** in ML, data science and quantitative
+**Open to internships and research collaborations** in ML/DL, AI, data science and quantitative
 finance. / Sẵn sàng cho các cơ hội thực tập và hợp tác nghiên cứu.
 
 ## `> Featured_projects/`
