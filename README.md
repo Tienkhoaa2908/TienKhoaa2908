@@ -112,7 +112,7 @@ Mình phụ trách backend: tìm kiếm ảnh từ kho NASA/IRSA, căn chỉnh �
 
 `Python` · `Astropy` · `NumPy` · `FITS / WCS` · `REST API` · `Vercel Functions` · `MongoDB`
 
-[Live app](https://touch-the-sky-nasa-space-apps-chanllenge-2026.vercel.app/?lang=en#night-sky) · [30-second pitch](https://github.com/dakiemdarktharr/nosleepclub_nasa_spherex/releases/download/pitch-v3/Touch-the-Sky-30s-v3.mp4) · [Certificate](https://github.com/Tienkhoaa2908/Touch-The-Sky---Nasa-space-apps-chanllenge-2026/blob/main/docs/assets/readme/space-apps-2026-certificate.pdf)
+[Live app](https://touch-the-sky-nasa-space-apps-chanllenge-2026.vercel.app/?lang=en#night-sky) · [Certificate](https://github.com/Tienkhoaa2908/Touch-The-Sky---Nasa-space-apps-chanllenge-2026/blob/main/docs/assets/readme/space-apps-2026-certificate.pdf)
 
 ### 🧩 [NSC Multi-Harness · Kivuno](https://github.com/Tienkhoaa2908/NSC-Multi-Harness) · Team1 Vietnam UniHack 2026 · team NoSleepClub
 
@@ -137,7 +137,7 @@ và phần tích hợp Claude vào không gian làm việc.
 
 `TypeScript` · `Electron` · `React` · `Solidity` · `Avalanche` · `MCP` · `OAuth`
 
-[Website & downloads](https://kivuno.vercel.app) · [Source & contributions](https://github.com/Tienkhoaa2908/NSC-Multi-Harness#my-contributions) · [Fuji contract](https://testnet.snowtrace.io/address/0xC3b323443C6964404880b04F949636f742671474)
+[Website & downloads](https://nsc-multi-harness.vercel.app) · [Source & contributions](https://github.com/Tienkhoaa2908/NSC-Multi-Harness#my-contributions) · [Fuji contract](https://testnet.snowtrace.io/address/0xb519Bdbd2CE3f5f773be9cE3A0Daa4EfCf86dE7B)
 
 ### 📚 [eng-major](https://github.com/Tienkhoaa2908/eng-major) · solo project
 
