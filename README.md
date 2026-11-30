@@ -114,6 +114,31 @@ Mình phụ trách backend: tìm kiếm ảnh từ kho NASA/IRSA, căn chỉnh �
 
 [Live app](https://touch-the-sky-nasa-space-apps-chanllenge-2026.vercel.app/?lang=en#night-sky) · [30-second pitch](https://github.com/dakiemdarktharr/nosleepclub_nasa_spherex/releases/download/pitch-v3/Touch-the-Sky-30s-v3.mp4) · [Certificate](https://github.com/Tienkhoaa2908/Touch-The-Sky---Nasa-space-apps-chanllenge-2026/blob/main/docs/assets/readme/space-apps-2026-certificate.pdf)
 
+### 🧩 [NSC Multi-Harness · Kivuno](https://github.com/Tienkhoaa2908/NSC-Multi-Harness) · Team1 Vietnam UniHack 2026 · team NoSleepClub
+
+A cross-platform desktop workspace where Codex, Claude and Antigravity work together on one
+Git project. The team chats, plans tasks with dependencies, runs independent work in parallel
+Git worktrees, and reviews every diff before it is merged. Plans are bought on Avalanche Fuji.
+
+**My role:**
+- **Blockchain payments on Avalanche:** wrote the Solidity contracts (`KivunoPlans`,
+  `KivunoPlansSponsored`) and the whole checkout. Every account gets a browser-encrypted
+  wallet, the buyer signs an EIP-3009 USDC authorization, a relayer pays gas, and the contract
+  verifies the signature, blocks replays and records the plan and expiry on chain.
+- **App update system:** in-app updates that verify size and SHA-256 before installing, with
+  helpers for macOS and Linux and staged updates on Windows. Shipped cross-platform releases
+  through CI with version-parity checks.
+- **Claude integration:** connected Claude web, Desktop and Code to the workspace through
+  OAuth and Kivuno's MCP server, with consent, per-project sharing and live connection status.
+- Also routed slide work to background Codex harnesses and fixed Antigravity and Gemini sign-in.
+
+Mình xây dựng toàn bộ hệ thống thanh toán blockchain trên Avalanche, hệ thống cập nhật ứng dụng
+và phần tích hợp Claude vào không gian làm việc.
+
+`TypeScript` · `Electron` · `React` · `Solidity` · `Avalanche` · `MCP` · `OAuth`
+
+[Website & downloads](https://kivuno.vercel.app) · [Source & contributions](https://github.com/Tienkhoaa2908/NSC-Multi-Harness#my-contributions) · [Fuji contract](https://testnet.snowtrace.io/address/0xC3b323443C6964404880b04F949636f742671474)
+
 ### 📚 [eng-major](https://github.com/Tienkhoaa2908/eng-major) · solo project
 
 A web app for learning technical English in AI, Data Science and Quantitative Finance by
@@ -171,7 +196,8 @@ Các yếu tố như thanh khoản, chu kỳ thanh toán T+2 và rủi ro sập 
 ```text
 ML / Data      Python · pandas · NumPy · scikit-learn · imbalanced-learn
 Quant          backtesting · walk-forward validation · cross-sectional models
-Backend / Web  TypeScript · Next.js · REST APIs · MongoDB · Vercel
+Backend / Web  TypeScript · Next.js · React · Electron · REST APIs · MongoDB · Vercel
+Blockchain     Solidity · Avalanche · EIP-3009 · ethers
 Science        Astropy · FITS / WCS
 Engineering    CI · reproducible pipelines · Vitest · Playwright
 ```
