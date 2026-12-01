@@ -8,8 +8,6 @@ Machine Learning · Deep Learning · LLM · Quantitative Finance · Applied AI S
 
 🏆 **1st Prize, VNG Track · 3rd Place Overall** — MLAI Hackathon 2026<br>
 📄 **First author, ISAS 2026** — Top 5 Vietnamese teams · paper under IOP review<br>
-🪐 **Galactic Problem Solver** — NASA Space Apps Challenge 2026
-
 [About me](https://khoa-notebook.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ti%E1%BA%BFn-khoa-%C4%91%C3%A0o-61b887398/) · [Email](mailto:khoadao29082007@gmail.com)
 
 </div>
