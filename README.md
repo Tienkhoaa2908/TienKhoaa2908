@@ -21,12 +21,8 @@ I work on machine learning, quantitative finance and AI systems. I enjoy taking 
 real-world problem, building the data pipeline and model end to end, and checking every
 result with careful evaluation.
 
-Sinh viên năm 2 ngành Khoa học Dữ liệu, Trường Đại học Bách khoa TP.HCM. Mình làm về
-machine learning, tài chính định lượng và hệ thống AI, từ xử lý dữ liệu đến mô hình và
-sản phẩm hoàn chỉnh.
-
 **Open to internships and research collaborations** in ML/DL, AI, data science and quantitative
-finance. / Sẵn sàng cho các cơ hội thực tập và hợp tác nghiên cứu.
+finance. 
 
 ## `> Featured_projects/`
 
@@ -51,9 +47,6 @@ the reason behind it.
 - Built **request grouping** for shared FAQ topics and incidents, and contributed to the
   requester and admin UI/UX.
 
-Mình thiết kế policy engine, xây API xử lý yêu cầu, luồng tài khoản nhân viên và tính năng
-gom nhóm yêu cầu liên quan.
-
 `TypeScript` · `Next.js` · `MongoDB` · `Gemini API` · `Vitest` · `Playwright`
 
 [Live demo](https://nsclub-support-desk.vercel.app) · [Source & contributions](https://github.com/Tienkhoaa2908/NSC-helpdesk---MLAI-hackathon-2026#my-contributions) · [Official results](https://www.facebook.com/hutechuniversity/posts/pfbid02aDmtNL88SKFYwZUSW7gRMWut1BLRCKFEPxb2ZkhA3j2vRQx8P5epe2AaP63dhZ82l)
@@ -75,9 +68,6 @@ algorithm and data pipeline**: reconstructing the fingerprint dataset (15,382 sa
 oversampling inside each fold, the long-context specialist and correction gate, temporal
 smoothing, and session-grouped and leave-one-day-out evaluation. I also **presented the
 paper** at the conference.
-
-Mình dẫn dắt nhóm, là tác giả đóng góp nhiều nhất, xây dựng toàn bộ thuật toán, xử lý dữ
-liệu và trực tiếp thuyết trình.
 
 `Python` · `scikit-learn` · `imbalanced-learn` · `pandas` · `signal processing`
 
@@ -107,9 +97,6 @@ game for students.
   timeouts, a response cache and per-IP rate limiting with MongoDB, deployed as Python
   serverless functions on Vercel.
 
-Mình phụ trách backend: tìm kiếm ảnh từ kho NASA/IRSA, căn chỉnh ảnh về cùng một lưới tọa độ
-để so sánh hai thời điểm, và hệ thống hiển thị chuỗi ảnh theo thời gian.
-
 `Python` · `Astropy` · `NumPy` · `FITS / WCS` · `REST API` · `Vercel Functions` · `MongoDB`
 
 [Live app](https://touch-the-sky-nasa-space-apps-chanllenge-2026.vercel.app/?lang=en#night-sky) · [Certificate](https://github.com/Tienkhoaa2908/Touch-The-Sky---Nasa-space-apps-chanllenge-2026/blob/main/docs/assets/readme/space-apps-2026-certificate.pdf)
@@ -132,9 +119,6 @@ Git worktrees, and reviews every diff before it is merged. Plans are bought on A
   OAuth and Kivuno's MCP server, with consent, per-project sharing and live connection status.
 - Also routed slide work to background Codex harnesses and fixed Antigravity and Gemini sign-in.
 
-Mình xây dựng toàn bộ hệ thống thanh toán blockchain trên Avalanche, hệ thống cập nhật ứng dụng
-và phần tích hợp Claude vào không gian làm việc.
-
 `TypeScript` · `Electron` · `React` · `Solidity` · `Avalanche` · `MCP` · `OAuth`
 
 [Website & downloads](https://nsc-multi-harness.vercel.app) · [Source & contributions](https://github.com/Tienkhoaa2908/NSC-Multi-Harness#my-contributions) · [Fuji contract](https://testnet.snowtrace.io/address/0xb519Bdbd2CE3f5f773be9cE3A0Daa4EfCf86dE7B)
@@ -148,9 +132,6 @@ IELTS-style questions that point to the evidence sentence, Vietnamese knowledge 
 FSRS spaced repetition, plus five vocabulary games. Content is written ahead of time and
 checked by an automated audit before every build, so the app runs as a fast static site
 with no login.
-
-Ứng dụng học tiếng Anh chuyên ngành AI, Data Science và Quant qua tài liệu thật. Mình tự
-thiết kế và xây dựng toàn bộ.
 
 `TypeScript` · `Next.js` · `FSRS` · `static site`
 
@@ -183,11 +164,6 @@ average. It ranks them on low volatility, 120-day relative strength and closenes
 - **Many common ideas did not help.** Adapting factor weights to recent IC, macro data,
   inverse-volatility weighting and "don't add to losers" rules all failed to improve on C3.
 
-Mình tự xây dựng toàn bộ hệ thống, từ thu thập dữ liệu, mô phỏng giao dịch theo luật thị
-trường Việt Nam đến mô hình và dashboard. Nghiên cứu cho thấy trên HOSE, các yếu tố đơn giản
-(biến động thấp, sức mạnh giá tương đối, gần đỉnh 52 tuần) hiệu quả hơn mô hình ML phức tạp.
-Các yếu tố như thanh khoản, chu kỳ thanh toán T+2 và rủi ro sập giá từng mã ảnh hưởng lớn
-đến kết quả.
 
 `Python` · `scikit-learn` · `pandas` · `walk-forward ML` · `backtesting` · `DNSE API` · `CI`
 
