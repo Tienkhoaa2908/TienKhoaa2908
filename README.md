@@ -75,6 +75,8 @@ paper** at the conference.
 
 **Galactic Problem Solver** certificate, NASA Space Apps Challenge 2026.
 
+![NASA Space Apps 2026 Galactic Problem Solver certificate for Dao Tien Khoa](https://raw.githubusercontent.com/Tienkhoaa2908/Touch-The-Sky---Nasa-space-apps-chanllenge-2026/main/docs/assets/readme/space-apps-2026-certificate.jpeg)
+
 A public web tool for the *Planet X and SPHEREx* challenge (rated Advanced). Users enter sky
 coordinates, pull real infrared images from NASA's SPHEREx mission, and compare the same
 region of sky at different times to spot moving or changing objects, alongside a learning
