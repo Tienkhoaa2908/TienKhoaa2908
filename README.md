@@ -7,7 +7,7 @@
 Machine Learning · Deep Learning · LLM · Quantitative Finance · Applied AI Systems
 
 🏆 **1st Prize, VNG Track · 3rd Place Overall** — MLAI Hackathon 2026<br>
-📄 **First author, ISAS 2026** — Top 5 Vietnamese teams · paper under IOP review<br>
+📄 **Main author, ISAS 2026** — Top 5 Vietnamese teams · paper under IOP review<br>
 [About me](https://khoa-notebook.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ti%E1%BA%BFn-khoa-%C4%91%C3%A0o-61b887398/) · [Email](mailto:khoadao29082007@gmail.com)
 
 </div>
@@ -52,7 +52,7 @@ the reason behind it.
 ### 📄 [DLCS: BLE Indoor Location Prediction](https://github.com/Tienkhoaa2908/ISAS2026-DLCS) · ISAS 2026
 
 **Top 5 among Vietnamese teams.** Paper accepted by the conference editors and now under
-IOP review. **First author and team lead** (team SQ3K).
+IOP review. **Main author and team lead** (team SQ3K).
 
 The system predicts which of 22 indoor locations a person is in from the Bluetooth Low
 Energy signals of 25 beacons. A hierarchical Random Forest works on 10-second signal
